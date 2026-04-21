@@ -3,7 +3,7 @@ DESCRIPTION = "Enable Bluetooth"
 HOMEPAGE = ""
 SECTION = "misc"
 LICENSE = "LGPL-2.1-only"
-LIC_FILES_CHKSUM = "file://${WORKDIR}/LICENSE;md5=1ebbd3e34237af26da5dc08a4e440464"
+LIC_FILES_CHKSUM = "file://${UNPACKDIR}/LICENSE;md5=1ebbd3e34237af26da5dc08a4e440464"
 DEPENDS = " bash"
 RDEPENDS:${PN} += " bash"
 SERVICE_NAME = "enable-bluetooth.service"
@@ -24,8 +24,8 @@ do_install:append() {
     install -d ${D}${CONFIG_DIR}
     install -d ${D}${systemd_system_unitdir}
 
-    install -m 0777 "${WORKDIR}/${SCRIPT_NAME}" ${D}${CONFIG_DIR}
-    install -m 0644 ${WORKDIR}/${SERVICE_NAME} ${D}${systemd_system_unitdir}
+    install -m 0777 "${UNPACKDIR}/${SCRIPT_NAME}" ${D}${CONFIG_DIR}
+    install -m 0644 ${UNPACKDIR}/${SERVICE_NAME} ${D}${systemd_system_unitdir}
 }
 
 FILES:${PN} += "${systemd_system_unitdir}/${SERVICE_NAME}"
