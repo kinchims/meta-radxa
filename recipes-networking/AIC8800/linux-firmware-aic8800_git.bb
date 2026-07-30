@@ -8,12 +8,11 @@ git://github.com/kinchims/aic8800.git;branch=main;protocol=https \
 SRCREV = "0eedf32387f0e567406da67efd2511cf1ba87d4f"
 DEPENDS += " virtual/libc"
 
-S = "${WORKDIR}/git"
-
 do_compile() {
 }
 
 do_install() {
+    bbwarn "test"
     install -d ${D}/vendor/etc/firmware
     find ${S}/src/SDIO/driver_fw/fw/* -type f -exec install -m 0644 {} ${D}/vendor/etc/firmware/ \;
 }
