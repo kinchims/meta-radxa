@@ -5,7 +5,7 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=1ebbd3e34237af26da5dc08a4e440464"
 SRC_URI = " \
 git://github.com/kinchims/aic8800.git;branch=main;protocol=https \
 "
-SRCREV = "df4c783b663eba1956579c681acd5e45f25c671d"
+SRCREV = "caff53a224d27745ccd12a3d11a44977e3e60f56"
 DEPENDS += " virtual/libc"
 inherit module 
 
